@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-label="Matbordet">
+  <rect width="64" height="64" rx="14" fill="#B4552D"/>
+  <circle cx="30" cy="33" r="17" fill="#FBF7EF"/>
+  <circle cx="30" cy="33" r="12.5" fill="none" stroke="#B4552D" stroke-width="2"/>
+  <circle cx="24" cy="33" r="5" fill="#E8B94A"/>
+  <circle cx="30" cy="26" r="5" fill="#2E7D4F"/>
+  <circle cx="36" cy="33" r="5" fill="#B4552D"/>
+  <circle cx="53" cy="12" r="6" fill="#E8B94A"/>
+</svg>

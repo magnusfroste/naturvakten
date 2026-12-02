@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-label="Naturvakten">
+  <rect width="64" height="64" rx="14" fill="#2E7D4F"/>
+  <path d="M14 50 C14 26 30 12 50 12 C50 36 34 50 14 50 Z" fill="#FBF7EF"/>
+  <path d="M18 46 L44 20" stroke="#2E7D4F" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="53" cy="12" r="5" fill="#E8B94A"/>
+</svg>
