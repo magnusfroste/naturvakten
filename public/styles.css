@@ -96,7 +96,10 @@ h1{font-size:2rem;margin:.2rem 0 .4rem;letter-spacing:.5px}
 .svarKnapp{font-size:clamp(.95rem,2.1vw,1.25rem);line-height:1.2;white-space:normal;
   border-top-width:10px;border-top-style:solid;border-top-color:var(--guld);
   padding:8px 6px;word-break:break-word;hyphens:auto}
-@media (max-width:430px){.svarKnapp{font-size:.92rem;min-height:70px}}
+@media (max-width:430px){.svarKnapp{font-size:.8rem;min-height:70px;letter-spacing:0;padding:8px 3px;hyphens:manual;word-break:normal;overflow-wrap:break-word}}
+@media (max-width:370px){.svarKnapp{font-size:.74rem}}
+/* a phone held upright: the HUD wraps to two rows, so the game below it is clear of the Kotten corner and can use the full width */
+@media (max-width:400px){#spel{padding-left:12px}}
 /* på telefon får brickorna stå under varandra – tre långa svar i rad blir för smalt */
 @media (max-width:600px){
   #svar{flex-direction:column;gap:8px}
